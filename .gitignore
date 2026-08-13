@@ -1,0 +1,10 @@
+.venv/
+.venv-1/
+.ipynb_checkpoints/
+
+audio/
+output/
+
+*.mp3
+*.wav
+*.flac
